@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Dulce Pastel — Pastelería Artesanal</title>
+  <meta name="description" content="Pastelería artesanal" />
+
+<!-- Google Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="ccs/style.css" />
+  <link rel="icon" type="image/png" href="favicon.ico" />
+</head>
+<body>
+
+  <!-- HEADER -->
+  <header>
+    <div class="container header-inner">
+      <h1 class="brand">
+        <a href="#inicio">
+        <img class="logo" src="Assets/By Alessa.svg" alt="Dulce Pastel" />
+        <span class="sr-only">Dulce Pastel</span>
+      </h1>
+      <nav aria-label="Navegación principal">
+        <ul class="nav-list">
+          <li><a href="#inicio">Inicio</a></li>
+          <li><a href="#productos">Productos</a></li>
+          <li><a href="#destacados">Destacados</a></li>
+          <li><a href="#contacto">Contacto</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+  <main id="inicio">
+
+    <!-- banner-->
+    <section class="hero-banner" aria-label="Promociones principal">
+          <img src="Assets/Banner principal Dulce pastel.svg"
+               alt="Dulce Pastel diseños que perduran" />
+    </section>
+
+    <!-- SECTION: Información -->
+    <section id="informacion" class="section info container" aria-labelledby="info-title">
+      <div class="info-grid">
+        <article class="info-item">
+          <svg class="info-ico" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="10" fill="none" stroke="#d66c82" stroke-width="2"/><path d="M7 13l3 3 7-7" fill="none" stroke="#d66c82" stroke-width="2"/></svg>
+          <h3>Retiro & Envios</h3>
+          <p>Retiro Almagro y Delivery CABA</p>
+        </article>
+        <article class="info-item">
+          <svg class="info-ico" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="6" width="18" height="12" rx="2" ry="2" fill="none" stroke="#d66c82" stroke-width="2"/><line x1="7" y1="10" x2="17" y2="10" stroke="#d66c82" stroke-width="2"/></svg>
+          <h3>Formas de pago</h3>
+          <p>Tarjetas, transferencia y efectivo.</p>
+        </article>
+        <article class="info-item">
+          <svg class="info-ico" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="10" fill="none" stroke="#d66c82" stroke-width="2"/><text x="12" y="16" text-anchor="middle" font-size="12" fill="#d66c82">%</text></svg>
+          <h3>Promociones</h3>
+          <p>Descuentos y Boxes especiales.</p>
+        </article>
+      </div>
+    </section>
+
+    <!-- SECTION: Productos -->
+<section id="productos" class="container section" aria-labelledby="prod-title">
+  <h2 id="prod-title">Productos</h2>
+
+  <div class="prod-grid">
+    <a class="prod-card" href="#tortas personalizadas">
+      <figure class="prod-media">
+        <img src="Assets/"  alt="Repostería: tortas personalizadas" />  <!-- pendiente de crear imagen -->
+      </figure>
+      <h3 class="prod-title">Tortas personalizadas</h3>
+    </a>
+
+    <a class="prod-card" href="#Mesa dulce">
+      <figure class="prod-media">
+        <img src="Assets/" alt="Mesa dulce" /> <!-- pendiente de crear imagen -->
+      </figure>
+      <h3 class="prod-title">Cupcake & Mesas dulces</h3>
+    </a>
+
+    <a class="prod-card" href="#Regalos">
+      <figure class="prod-media">
+        <img src="Assets/" alt="Cajas Tematicas" /> <!-- pendiente de crear imagen -->
+      </figure>
+      <h3 class="prod-title">Regalos</h3>
+    </a>
+  </div>
+ </section>
+
+ <!-- SECTION: Destacados -->
+    <section id="destacados" class="container section" aria-labelledby="destacados-title">
+      <h2 id="destacados-title">Destacados</h2>
+      <div class="destacados">
+        <article class="dest-card">
+          <img src="Assets/" alt="Cupcakes Rosé"> <!-- pendiente de crear imagen -->
+          <div class="dest-body">
+            <h3>Cupcakes Rosé</h3><span class="price">$16.000 </span>
+          </div>
+        </article>
+        <article class="dest-card">
+          <img src="Assets/" alt="Mini Cake">
+          <div class="dest-body">
+            <h3>Mini Cake</h3><span class="price">$25.000</span>
+          </div>
+        </article>
+        <article class="dest-card">
+          <img src="Assets/" alt="Box Mamá: Tentación">
+          <div class="dest-body">
+            <h3>Box mamá tentación</h3><span class="price">$16.500</span>
+          </div>
+        </article>
+        <article class="dest-card">
+          <img src="Assets/" alt="Box Mamá: Tentación Deluxe">
+          <div class="dest-body">
+            <h3>Box Mamá: Tentación Deluxe</h3><span class="price">$24.000</span>
+          </div>
+        </article>
+      </div>
+    </section>
+
+ <!-- SECTION: Instagram -->
+ <div class="instagram-feed"> 
+ <script src="https://elfsightcdn.com/platform.js" async></script>
+ <div class="elfsight-app-f229f41e-a3ba-4d87-bbf7-1ab14015273e" data-elfsight-app-lazy>
+ </div>
+   
+ <!-- SECTION: Contacto -->
+    <section id="contacto" class="container section" aria-labelledby="contact-title">
+      <h2 id="contact-title">Contacto</h2>
+      <p>Pedidos personalizados para cumpleaños, bodas y eventos. ¡Escríbenos!</p>
+      <form class="contact-form" action="https://formspree.io/f/movknezr" method="POST">
+        <div class="form-row">
+          <label for="name">Nombre</label>
+          <input id="name" name="name" type="text" placeholder="Tu nombre" required />
+        </div>
+        <div class="form-row">
+          <label for="email">Correo electrónico</label>
+          <input id="email" name="_replyto" type="email" placeholder="tu@email.com" required />
+        </div>
+        <div class="form-row">
+          <label for="message">Mensaje</label>
+          <textarea id="message" name="message" rows="5" placeholder="Qué te gustaría pedir..." required></textarea>
+        </div>
+        <button type="submit">Enviar</button>
+      </form>
+  </main>
+
+  <!-- FOOTER -->
+  <footer>
+    <div class="payments container" aria-labelledby="pay-title">
+      <h3 id="pay-title">Medios de pago</h3>
+      <ul class="pay-logos" aria-label="Tarjetas disponibles">
+        <li>VISA</li>
+        <li>Mastercard</li>
+        <li>Amex</li>
+        <li>Cabal</li>
+        <li>Maestro</li>
+        <li>Naranja</li>
+      </ul>
+    </div>
+    <div class="container footer-inner">
+      <p>&copy; <span id="year"></span> Dulce Pastel — Pastelería Artesanal</p>
+      </ul>
+    </div>
+  </footer>
+  
+<script>
+    // Año dinámico
+    document.getElementById('year').textContent = new Date().getFullYear();
+
+  </script>
+</body>
+</html>
